@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Unused full audio track (the app uses the trimmed clip)
+FOTO KITA BLUR - SAL PRIADI.mp3
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
